@@ -1,38 +1,64 @@
-<p align="center">
-    <a href="https://laravel.com" target="_blank">
-        <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo">
-    </a>
-</p>
+# Task Management API
 
-<p align="center">
-    <a href="https://github.com/yourusername/task-management/actions/workflows/tests.yml">
-        <img src="https://github.com/yourusername/task-management/actions/workflows/tests.yml/badge.svg" alt="Build Status">
-    </a>
-    <a href="https://packagist.org/packages/laravel/framework">
-        <img src="https://img.shields.io/badge/Laravel-11.x-FF2D20?logo=laravel&logoColor=white" alt="Laravel Version">
-    </a>
-    <a href="https://php.net">
-        <img src="https://img.shields.io/badge/PHP-8.2+-777BB4?logo=php&logoColor=white" alt="PHP Version">
-    </a>
-    <a href="LICENSE.md">
-        <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License">
-    </a>
-</p>
+A RESTful API built with Laravel 11 for managing tasks, user profiles, categories, and favorites.
 
----
+## Project Overview
 
-# Task Management System (Laravel 11 API)
+An individual backend project developed to practice RESTful API development, database relationships, authentication, and request validation.
 
-A modern task management application built with Laravel 11
+## Technologies
 
-## 🛠️ System Requirements
+- PHP 8.2+
+- Laravel 11
+- MySQL
+- Laravel Sanctum
+- Eloquent ORM
+- Composer
 
-- PHP 8.2 or higher
-- Composer 2.5+
-- Database (MySQL 8.0+/PostgreSQL 15+/SQLite 3.35+)
+## Features
 
-## ⚡ Quick Installation
+- User registration, login, and logout.
+- Token-based authentication using Laravel Sanctum.
+- Task creation, retrieval, updating, and deletion.
+- Task sorting by priority.
+- Task categories and favorites.
+- User profile management.
+- Role-based middleware.
+- Form Request validation.
+- Exception handling and JSON responses.
+
+## Installation
 
 1. Clone the repository:
 
-git clone https://github.com/MohamedQatish/Task-Manager-Laravel11-API
+   `git clone https://github.com/osama-osoo/Task-Manager-Laravel-API.git`
+
+2. Navigate to the project directory:
+
+   `cd Task-Manager-Laravel-API`
+
+3. Install dependencies:
+
+   `composer install`
+
+4. Create the environment file:
+
+   `cp .env.example .env`
+
+5. Generate the application key:
+
+   `php artisan key:generate`
+
+6. Configure your MySQL database in the `.env` file.
+
+7. Run database migrations:
+
+   `php artisan migrate`
+
+8. Start the development server:
+
+   `php artisan serve`
+
+## Authentication
+
+Protected API endpoints require a Bearer token generated through the
